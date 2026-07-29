@@ -6,7 +6,7 @@
 Adds table hints to a query\.
 
 ```csharp
-public static System.Linq.IQueryable<TSource> WithTableHints<TSource>(this System.Linq.IQueryable<TSource> source, System.Collections.Generic.IEnumerable<DotDoc.EntityFrameworkCore.Extensions.TableHints.ITableHint> tableHints)
+public static System.Linq.IQueryable<TSource> WithTableHints<TSource>(this System.Linq.IQueryable<TSource> source, params System.Collections.Generic.IEnumerable<DotDoc.EntityFrameworkCore.Extensions.TableHints.ITableHint> tableHints)
     where TSource : class;
 ```
 #### Type parameters
@@ -32,4 +32,4 @@ The table hints to add\.
 
 #### Returns
 [System\.Linq\.IQueryable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.linq.iqueryable-1 'System\.Linq\.IQueryable\`1')[TSource](TableHintExtensions.WithTableHints.O86MSQXMFDW06623O4J3WDBEC#DotDoc.EntityFrameworkCore.Extensions.TableHints.TableHintExtensions.WithTableHints_TSource_(thisSystem.Linq.IQueryable_TSource_,System.Collections.Generic.IEnumerable_DotDoc.EntityFrameworkCore.Extensions.TableHints.ITableHint_).TSource 'DotDoc\.EntityFrameworkCore\.Extensions\.TableHints\.TableHintExtensions\.WithTableHints\<TSource\>\(this System\.Linq\.IQueryable\<TSource\>, System\.Collections\.Generic\.IEnumerable\<DotDoc\.EntityFrameworkCore\.Extensions\.TableHints\.ITableHint\>\)\.TSource')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.linq.iqueryable-1 'System\.Linq\.IQueryable\`1')  
-The number of rows updated in the database\.
+An instance of the [TSource](TableHintExtensions.WithTableHints.O86MSQXMFDW06623O4J3WDBEC#DotDoc.EntityFrameworkCore.Extensions.TableHints.TableHintExtensions.WithTableHints_TSource_(thisSystem.Linq.IQueryable_TSource_,System.Collections.Generic.IEnumerable_DotDoc.EntityFrameworkCore.Extensions.TableHints.ITableHint_).TSource 'DotDoc\.EntityFrameworkCore\.Extensions\.TableHints\.TableHintExtensions\.WithTableHints\<TSource\>\(this System\.Linq\.IQueryable\<TSource\>, System\.Collections\.Generic\.IEnumerable\<DotDoc\.EntityFrameworkCore\.Extensions\.TableHints\.ITableHint\>\)\.TSource') with the table hints applied\.
